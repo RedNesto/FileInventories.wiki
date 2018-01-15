@@ -26,6 +26,16 @@ The `durability` sets the actual damages of the item.
 
 The `hide_attributes` hides the attributes of the item.
 
+The `hide_enchantments` hides the enchantments of the item.
+
+The `hide_unbreakable` hides the unbreakable attribute of the item.
+
+The `hide_can_destroy` hides the "Can Destroy" lore of the item.
+
+The `hide_can_place` hides the "Can Place" lore of the item.
+
+The `hide_misc` hides some random values of the item.
+
 The `enchantments` lists all the enchantments to apply to the item.
 - Each enchantment is a JSON object in which there is two properties:
  - the `type` defining the type of the Enchantment.
