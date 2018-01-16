@@ -45,8 +45,6 @@ The `enchantments` lists all the enchantments to apply to the item.
 
 The `lore`, a list where a value is a line in the item's lore.
 
-The `hide_attributes` set to `true` will hide all attributes of the item.
-
 ---
 
 _The following may not be changed, like the `id` since they are used in the code:_
