@@ -14,9 +14,7 @@ The items must always have at least two properties: the `id` and the `type`.
 The `id` **must not** be changed, it has been defined by the developer and may be used in the code,
  allowing the plugin to identify this item amongst the others.
 
-The `type` defines the type of the item, like `STICK` or `ANVIL`.
- A complete list can be found [here](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/item/ItemTypes.html) 
- in the `Field and Description` column.
+The `type` defines the type of the item, like `minecraft:stick` or `minecraft:anvil`.
 
 The `displayname` sets the name of the item. You can use `&` color codes.
 
