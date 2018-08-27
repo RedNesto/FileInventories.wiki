@@ -1,16 +1,17 @@
 # Sponge
 
-FileInventories actually supports SpongeAPI 7.0.0 only, therefor prior and previous versions of the API may not work.
+FileInventories actually supports SpongeAPI 7.0.0 (7.1.0 may work,), that means previous and next versions of the API may not work.
 
 ## For server owners
 
-If you have a Sponge plugin supporting FIleInventories, you can use it for the inventories the developer supports (via this API).
+FileInventories alone is useless, but if you have another plugin supporting it, you will be able to customize its items and inventories.
 
-You can find a complete list of what you can add for each item and inventory [here](Sponge-Properties).
+You can find a complete reference of what you can add for each item and inventory [here](Sponge-Properties).
 
 ## For Developers
 
-Migrating to FileInventories may be a lot of work, depending on the quantity of inventories and the content of these inventories,
- but it will let your users design its inventories the way they want, with custom lore, displayname, etc... and spending some time worth it!
+Migrating to FileInventories may require some work, depending on the quantity of inventories and the content of these inventories,
+ but this will let users customize your plugin's inventories the way they want (with custom lore, displayname, etc...),
+ spending some time to migrate worth it!
 
-If you want a complete reference for items and inventories properties, you can find it [here](Sponge-Properties).
+You can find a complete reference of item and inventory properties [here](Sponge-Properties).

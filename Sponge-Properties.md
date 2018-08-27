@@ -1,20 +1,18 @@
 # Sponge - Properties
 
-Here is listed all properties of the items and inventories files for the Sponge version of the plugin.
-
-**Important Note:** You should never change the 
+Here are listed all the available properties for items and inventories files for the Sponge version of the plugin.
 
 - [Items Reference](#items)
 - [Inventories Reference](#inventories)
 
 ## Items
 
-The items must always have at least two properties: the `id` and the `type`.
+The items must always have at least two properties: an `id` and a `type`.
 
 The `id` **must not** be changed, it has been defined by the developer and may be used in the code,
  allowing the plugin to identify this item amongst the others.
 
-The `type` defines the type of the item, like `minecraft:stick` or `minecraft:anvil`.
+The `type` defines the type of the item via its ID, like `minecraft:stick` or `minecraft:anvil`.
 
 The `displayname` sets the name of the item. You can use `&` color codes.
 
@@ -45,13 +43,12 @@ The `lore`, a list where a value is a line in the item's lore.
 
 ---
 
-_The following may not be changed, like the `id` since they are used in the code:_
-
+_The following should not be changed (like the `id`) since they are used in the code:_
 - `on_interact_right_click` is used to listen to a player's right click in the world.
 - `on_interact_left_click` is used to listen to a player's left click in the world.
 - `on_right_click` is used to listen to a player's right click on this item in an inventory.
 - `on_left_click` is used to listen to a player's left click on this item in an inventory.
-- `on_create` is used to listen the creation of this item, in the case where you want to do something special to this item.
+- `on_create` is used to listen the creation of this item, in case you want to do some special actions on it.
 
 ## Inventories
 
