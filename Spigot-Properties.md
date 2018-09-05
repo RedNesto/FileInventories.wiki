@@ -28,10 +28,10 @@ The `hide_attributes` hides the attributes of the item.
 
 The `enchantments` lists all the enchantments to apply to the item.
 - Each enchantment is a JSON object in which there is two properties:
- - the `enchantment` defining the type of the Enchantment.
+  - the `enchantment` defining the type of the Enchantment.
   A list of all EnchantmentTypes can be found
    [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html)
- - the `level`, the level of the wanted enchantment
+  - the `level`, the level of the wanted enchantment
 
 The `lore`, a list where a value is a line in the item's lore.
 
@@ -60,8 +60,8 @@ The `title` sets the title of this inventory.
 
 The `items` defines the content of the inventory:
 - Each value is a JSON object with:
- - a `slot` in which put the item
- - an `id`, the one of a FileItem
+  - a `slot` in which put the item
+  - an `id`, the one of a FileItem
 
 ---
 
