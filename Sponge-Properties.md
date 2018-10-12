@@ -38,7 +38,7 @@ The `enchantments` lists all the enchantments to apply to the item.
   A list of all EnchantmentTypes can be found [here](https://minecraft.gamepedia.com/Enchanting/ID)
   - the `level`, the level of the wanted enchantment
 
-The `lore`, a list where a value is a line in the item's lore.
+The `lore`, a list where a value is a line in the item's lore. Supports `&` color codes.
 
 ---
 
