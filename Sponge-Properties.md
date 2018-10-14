@@ -9,8 +9,8 @@ Here are listed all the available properties for items and inventories files for
 
 The items must always have at least two properties: an `id` and a `type`.
 
-The `id` **must not** be changed, it has been defined by the developer and may be used in the code,
- allowing the plugin to identify this item amongst the others.
+The `id` **must not** be changed if it has been defined by the developer, as it is probably used in the code,
+ to allow the plugin to identify this item amongst the others.
 
 The `type` defines the type of the item via its ID, like `minecraft:stick` or `minecraft:anvil`.
 
@@ -54,8 +54,8 @@ _The following should not be changed (like the `id`) since they are used in the 
 
 An inventory must always have at least an `id` and `rows` defined.
 
-The `id` **must not** be changed, it has been defined by the developer and may be used in the code,
- allowing the plugin to identify this inventory amongst the others.
+The `id` **must not** be changed if it has been defined by the developer, as it is probably used in the code,
+ to allow the plugin to identify this inventory amongst the others.
 
 The `rows` defines the number of rows this inventory will have.
 
